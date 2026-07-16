@@ -27,10 +27,9 @@ void main()
     gpio_set_dir(PIN_LED, GPIO_OUT);
     gpio_put(PIN_LED, true);
 
-    // Set 250MHz clock to get more cycles in between CLK pulses.
-    // This is the lowest value I was able to make the code work.
-    // Should be still considered safe for most Pico boards.
-    set_sys_clock_khz(250000, true);
+    // Experimental marginal-board build: lower the PicoBoot clock from 250MHz
+    // to 240MHz while preserving the original v0.3.1 wiring.
+    set_sys_clock_khz(240000, true);
 
     // Prioritize DMA engine as it does the most work
     bus_ctrl_hw->priority = BUSCTRL_BUS_PRIORITY_DMA_W_BITS | BUSCTRL_BUS_PRIORITY_DMA_R_BITS;

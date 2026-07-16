@@ -3,6 +3,16 @@
 
 # PicoBoot
 
+## Experimental v0.3.1 240MHz Patch
+
+This fork is an unofficial PicoBoot v0.3.1 experiment for marginal Raspberry Pi Pico boards that fail the original 250MHz clock switch.
+
+Changes from PicoBoot v0.3.1:
+* Lowers the RP2040 system clock target from 250MHz to 240MHz.
+* Preserves original v0.3.1 wiring: GP4 = CS, GP5 = CLK, GP6/GP7 = bridged data.
+
+This build may not meet PicoBoot timing on every GameCube. Use it as a test build, not as an upstream PicoBoot release.
+
 This is a long awaited IPL replacement modchip for Nintendo GameCube. It's open source, cheap and easy to install.
 
 

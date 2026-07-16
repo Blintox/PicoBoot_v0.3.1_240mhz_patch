@@ -1,0 +1,23 @@
+PicoBoot v0.3.1 original-wiring 240 MHz clock experiment
+Source UF2: C:\Users\John Hunter Allen\Dropbox\PC\Downloads\picoboot.uf2
+Output UF2: C:\Users\John Hunter Allen\Dropbox\PC\Documents\New project\v031_original_wiring_clock_experiments\picoboot_v0.3.1_original_wiring_clock_240mhz.uf2
+Original SHA256: 55c5137e5ed90c2fb3cce59b0c3e3fb77fea8ddcef92f92660669318b00d7196
+Output SHA256:   45e82160e46fd97099cac0b0d3fde2dc6a98c59a1a47f514ac2dc759b642e812
+UF2 size: 519168 bytes, blocks: 1014
+Raw image base: 0x10000000, end: 0x1003f600, length: 259584 bytes
+Changed UF2 bytes: 2
+
+Patch:
+0x1003d6ec: set_sys_clock_khz literal 250000 -> 240000
+
+Wiring:
+Original v0.3.1 wiring preserved: GP4=CS, GP5=CLK, GP6/GP7=data bridge style. No GPIO remap was applied.
+
+Caveat:
+Experimental image. Lowering the clock may improve marginal Pico stability, but it may also break PicoBoot/GameCube timing.
+
+Embedded strings seen:
+2.1.1
+May 18 2025
+Release
+picoboot
